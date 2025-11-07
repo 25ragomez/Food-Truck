@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="icon" href="./assets/media/img/Foodies.ico">
+   <link rel="stylesheet" href="./assets/css/index_style.css">
+   <link rel="stylesheet" href="./assets/css/productos.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link
+      href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:ital,wght@0,1..1000;1,1..1000&display=swap"
+      rel="stylesheet">
+   <script src="https://kit.fontawesome.com/cbd558f425.js" crossorigin="anonymous"></script>
+   <title>Productos</title>
+</head>
+
+<body>
+   <div class="grilla">
+      <nav class="navbar">
+         <input type="checkbox" id="check">
+         <label for="check" class="checkbtn">
+            <i class="fa-solid fa-bars"></i>
+         </label>
+         <a href="#" class="enlace">
+            <div class="container">
+               <img src="./assets/media/img/foodies_logo.png" alt="logo" class="logo">
+            </div>
+         </a>
+         <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html" class="active">Productos</a></li>
+            <li><a href="donde_estamos.html">Donde estamos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="pedidos.html">Pedidos</a></li>
+         </ul>
+         <div class="ondas">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+               <path fill="#ff9500" fill-opacity="1"
+                  d="M0,288L48,293.3C96,299,192,309,288,298.7C384,288,480,256,576,213.3C672,171,768,117,864,133.3C960,149,1056,235,1152,224C1248,213,1344,107,1392,53.3L1440,0L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z">
+               </path>
+            </svg>
+         </div>
+      </nav>
+      <main class="contenido">
+         <div class="titulo">
+            <h2>Algo de nuestro menú</h2>
+         </div>
+
+         <div id="carrusel">
+            <input type="radio" name="carrusel" id="foto1" checked>
+            <input type="radio" name="carrusel" id="foto2">
+            <input type="radio" name="carrusel" id="foto3">
+            <input type="radio" name="carrusel" id="foto4">
+            <input type="radio" name="carrusel" id="foto5">
+            <div id="fotos">
+               <div id="desborde">
+                  <div class="interior">
+                     <div class="cuadro foto_1">
+                        <div class="contenido">
+                           <img src="./assets/media/img/sand_milanesa.jpg" alt="">
+                        </div>
+                     </div>
+                     <div class="cuadro foto_2">
+                        <div class="contenido">
+                           <img src="./assets/media/img/lomito.jpg" alt="lomito">
+                        </div>
+                     </div>
+                     <div class="cuadro foto_3">
+                        <div class="contenido">
+                           <img src="./assets/media/img/hamburguesa.jpg" alt="hamburguesa">
+                        </div>
+                     </div>
+                     <div class="cuadro foto_4">
+                        <div class="contenido">
+                           <img src="./assets/media/img/ensalada.jpg" alt="ensalada">
+                        </div>
+                     </div>
+                     <div class="cuadro foto_5">
+                        <div class="contenido">
+                           <img src="./assets/media/img/postre.jpg" alt="">
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div id="control">
+               <label for="foto1"></label>
+               <label for="foto2"></label>
+               <label for="foto3"></label>
+               <label for="foto4"></label>
+               <label for="foto5"></label>
+            </div>
+            <div id="puntos">
+               <label for="foto1"></label>
+               <label for="foto2"></label>
+               <label for="foto3"></label>
+               <label for="foto4"></label>
+               <label for="foto5"></label>
+            </div>
+         </div>
+         <div class="celda" id="texto">
+            <p>
+               Nuestros sándwiches de milanesa y lomitos son el alma de nuestro food truck. Preparados con ingredientes
+               frescos y de la más alta calidad, estos sándwiches están llenos de sabor y aroma. La milanesa crujiente y
+               dorada, combinada con vegetales frescos y panes artesanales, te llevará a un viaje culinario que
+               recordarás por siempre. No te pierdas
+               nuestros lomitos, jugosos y sabrosos, perfectos para cualquier momento del día.
+               <br>
+               Para los fanáticos de las hamburguesas, ofrecemos una selección que va más allá de lo común. Nuestras
+               hamburguesas están hechas a mano, utilizando carne de primera y acompañamientos gourmet que las elevan a
+               otro nivel. Ya sea que prefieras una hamburguesa clásica con queso y bacon o algo más innovador con
+               ingredientes especiales, tenemos algo para ti.
+               <br>
+               Y para cerrar con broche de oro, no puedes dejar de probar nuestros postres. Desde tortas irresistibles
+               hasta dulces tradicionales argentinos, cada postre es una obra maestra que endulzará tu día. Ven y
+               disfruta de una comida deliciosa en nuestro food truck, donde la pasión por la buena comida se encuentra
+               con la calidez y la hospitalidad porteña. ¡Foodie te espera o va cerca tuyo!
+            </p>
+         </div>
+      </main>
+      <footer class="pie-de-pagina">
+         <div class="grupo-1">
+            <div class="box">
+               <a>SOBRE NOSOTROS</a>
+               <p> Las fotografías en este sitio fueron extraídas de la web y son de procedencia indeterminada, están
+                  modificadas y adaptadas a solo efecto de ser presentadas en un Trabajo Práctico del programa Codo a
+                  Codo del Ministerio de Educación del Gobierno de Buenos Aires CABA</p>
+            </div>
+            <div class="box">
+               <figure>
+                  <a href="#">
+                     <img src="./assets/media/img/Foodies_Truck.png" alt="logo">
+                  </a>
+               </figure>
+            </div>
+            <div class="box">
+               <a>SÍGUENOS</a>
+               <div class="red-social">
+                  <i class="fa-brands fa-x-twitter"></i>
+                  <i class="fa-brands fa-instagram"></i>
+                  <i class="fa-brands fa-youtube"></i>
+                  <i class="fa-brands fa-facebook-f"></i>
+               </div>
+            </div>
+         </div>
+         <div class="grupo-2">
+            <small>&copy;2024 <b>Foodies - Gastronomía sobre ruedas</b> - Todos los Derechos Reservados.</small>
+         </div>
+      </footer>
+   </div>
+</body>
+
+</html>
